@@ -7,4 +7,4 @@ A: Can be one of the below two:
 2. Check the "Browser" key in registry: "HKEY_CURRENT_USER\Software\Stash_Helper" and see which Browser you had chosen. Valid values are "Firefox", "Chrome", or "Edge".
 ##
 Q: There are some errors in the browser or the Stash, but I cannot see any error messages.<br>
-A: To troubleshoot those problems. You can check on "Show Stash Console" or "Show WD Console" in settings, or you can set "1" to the registry settings in "HKEY_CURRENT_USER\Software\Stash_Helper" Next time Stash_Helper starts, it will show both consoles, and you will see a lot more information about what's happening in the background.
+A: To troubleshoot those problems. You can check on "Show Stash Console" or "Show WD Console" in settings, or you can set "1" to the "ShowStashConsole" key or "ShowWDConsole" key in registry: "HKEY_CURRENT_USER\Software\Stash_Helper". Next time Stash_Helper starts, it will show both consoles, and you will see a lot more information about what's happening in the background.
